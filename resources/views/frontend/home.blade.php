@@ -5,6 +5,7 @@
 @section('content')
 <div class="space-y-10">
 
+<<<<<<< HEAD
     <!-- Iklan Header (banner atas beranda) -->
     @if($iklanHeader && $iklanHeader->gambar)
         <div class="text-center">
@@ -17,13 +18,21 @@
 
     <!-- ========================================================================= -->
     <!-- 1. HERO CONTAINER: SLIDER BERITA TERBARU (BERFOTO)                              -->
+=======
+    <!-- ========================================================================= -->
+    <!-- 1. HERO CONTAINER: SLIDER BERITA TERPOPULER                              -->
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
     <!-- ========================================================================= -->
     <section class="w-full space-y-2.5">
         
         <!-- Full-width Hero Slider Container -->
         <div id="heroSlider" class="relative w-full aspect-[21/9] sm:aspect-[24/9] md:aspect-[28/9] min-h-[240px] sm:min-h-[320px] md:min-h-[390px] rounded-xl overflow-hidden bg-zinc-950 group shadow-md">
             
+<<<<<<< HEAD
             @foreach($heroArticles as $index => $slide)
+=======
+            @foreach($popularArticles as $index => $slide)
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                 @php
                     $slideTitle = $slide->judul;
                     $slideLink = route('article.show', $slide->slug);
@@ -46,6 +55,7 @@
                         <!-- Low-opacity Solid Black Overlay (NO GRADIENT) -->
                         <div class="absolute inset-0 bg-black/55"></div>
 
+<<<<<<< HEAD
                         <!-- Kotak HEADLINE (pojok kiri atas, seperti Cuplik lama) -->
                         <span class="absolute top-0 left-0 z-30 bg-[#008a24] text-white font-extrabold uppercase tracking-wide text-sm sm:text-base md:text-lg px-4 py-2 sm:px-5 sm:py-2.5">
                             HEADLINE
@@ -53,6 +63,13 @@
 
                         <!-- Slide Text Overlay (DM Sans Font) -->
                         <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-8 md:p-10 z-20 text-white space-y-2.5 max-w-4xl">
+=======
+                        <!-- Slide Text Overlay (DM Sans Font) -->
+                        <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-8 md:p-10 z-20 text-white space-y-2.5 max-w-4xl">
+                            <span class="px-2.5 py-1 rounded text-[10px] sm:text-xs font-black uppercase tracking-wider bg-[#d60000] text-white inline-block shadow">
+                                {{ $slideCat }}
+                            </span>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                             <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-black leading-tight tracking-tight text-white drop-shadow-md line-clamp-2">
                                 {{ $slideTitle }}
                             </h2>
@@ -65,7 +82,11 @@
 
         <!-- Slide Indicator Dots (Bottom Right, outside box container) -->
         <div class="flex items-center justify-end gap-2 pr-1 pt-1">
+<<<<<<< HEAD
             @foreach($heroArticles as $index => $slide)
+=======
+            @foreach($popularArticles as $index => $slide)
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                 <button type="button" onclick="goToSlide({{ $index }})" class="hero-dot w-2.5 h-2.5 rounded-full transition-all duration-300 {{ $index === 0 ? 'bg-[#008a24] scale-125' : 'bg-gray-300 dark:bg-zinc-700 hover:bg-gray-400' }}" aria-label="Slide {{ $index + 1 }}"></button>
             @endforeach
         </div>
@@ -73,15 +94,25 @@
     </section>
 
     <!-- ========================================================================= -->
+<<<<<<< HEAD
     <!-- 2. BOX CONTAINER: BERITA TERBARU (GREEN BACKGROUND, 3 COLS CARD IMAGE 1)  -->
+=======
+    <!-- 2. BOX CONTAINER: BERITA PILIHAN (GREEN BACKGROUND, 3 COLS CARD IMAGE 1)  -->
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
     <!-- ========================================================================= -->
     <section class="w-full bg-[#008a24] rounded-xl p-6 sm:p-8 text-white space-y-6 shadow-sm">
         
         <div class="flex items-center justify-between border-b border-white/20 pb-3">
             <h2 class="text-xl sm:text-2xl font-black tracking-tight text-white uppercase">
+<<<<<<< HEAD
                 Berita Terbaru
             </h2>
             <span class="text-xs text-white/90 font-semibold tracking-wide">Update Terkini dari Redaksi</span>
+=======
+                Berita Pilihan
+            </h2>
+            <span class="text-xs text-white/90 font-semibold tracking-wide">Kurasi Redaksi Hari Ini</span>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
         </div>
 
         <!-- 3 Columns Grid from Left to Right using Card Image 1 (1 col mobile, 3 cols tablet & desktop) -->
@@ -340,6 +371,7 @@
                 </a>
             </div>
 
+<<<<<<< HEAD
             <!-- 2b. Iklan Baris -->
             <div class="bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl p-5 space-y-4 shadow-sm">
                 <div class="flex items-center justify-between border-b border-gray-100 dark:border-zinc-800 pb-2.5">
@@ -377,6 +409,24 @@
             <!-- 3. Space Iklan (Sidebar Banner) -->
             @include('frontend.partials.iklan-sidebar')
             @include('frontend.partials.iklan-slide')
+=======
+            <!-- 3. Space Iklan (Sidebar Banner) -->
+            <div class="bg-gray-50 dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl p-4 text-center">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-2">
+                    Space Iklan Sponsor
+                </span>
+                @if($iklanSidebar && $iklanSidebar->gambar)
+                    <a href="{{ $iklanSidebar->link ?: '#' }}" class="block max-w-[300px] mx-auto">
+                        <img src="{{ asset($iklanSidebar->gambar) }}" alt="{{ $iklanSidebar->judul }}" class="w-full h-auto rounded-lg mx-auto">
+                    </a>
+                @else
+                    <div class="h-44 bg-zinc-100 dark:bg-zinc-800 rounded-lg flex flex-col items-center justify-center p-4 border border-dashed border-gray-300 dark:border-zinc-700">
+                        <span class="text-xs font-bold text-gray-500 uppercase">Banner 300 × 250 px</span>
+                        <span class="text-[10px] text-gray-400 mt-1">Advertorial &amp; Promosi Usaha</span>
+                    </div>
+                @endif
+            </div>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
 
             <!-- 4. Berita Terpopuler (Numbered List 01 to 05) -->
             <div class="bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl p-5 space-y-4 shadow-sm">
@@ -560,4 +610,8 @@
         });
     }
 </script>
+<<<<<<< HEAD
 @endsection
+=======
+@endsection
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5

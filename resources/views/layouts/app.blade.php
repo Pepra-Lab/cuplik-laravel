@@ -340,11 +340,16 @@
         <!-- Horizontal Desktop & Tablet Navigation List: overflow-x-auto scrollbar-none to prevent tablet overflow -->
         <div class="hidden md:block">
             <hr class="border-gray-200 dark:border-zinc-800">
+<<<<<<< HEAD
             <nav class="bg-white dark:bg-[#121212] overflow-x-auto xl:overflow-visible scrollbar-none">
+=======
+            <nav class="bg-white dark:bg-[#121212] overflow-x-auto scrollbar-none">
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center md:justify-start xl:justify-between gap-1 text-xs sm:text-sm font-extrabold tracking-tight whitespace-nowrap py-1">
                     <a href="{{ route('home') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('home') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
                         HOME
                     </a>
+<<<<<<< HEAD
                     @foreach($mainNavCategories as $cat)
                         @if($cat['slug'] === 'politik')
                             {{-- POLITIK: submenu Real Count (dropdown hanya di layar lebar; di layar kecil tampil sebagai link biasa) --}}
@@ -364,12 +369,20 @@
                             {{ $cat['nama'] }}
                         </a>
                         @endif
+=======
+
+                    @foreach($mainNavCategories as $cat)
+                        <a href="{{ route('category.show', $cat['slug']) }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->is('kanal/'.$cat['slug'].'*') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
+                            {{ $cat['nama'] }}
+                        </a>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                     @endforeach
                     
                     <a href="{{ route('video.index') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('video.*') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
                         VIDEO
                     </a>
 
+<<<<<<< HEAD
                     <a href="{{ route('index') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('index') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
                         INDEX
                     </a>
@@ -377,6 +390,15 @@
                     <a href="{{ route('poll.index') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('poll.*') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
                         POLLING
                     </a>
+=======
+                    <a href="{{ route('poll.index') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('poll.*') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
+                        POLLING
+                    </a>
+
+                    <a href="{{ route('realcount.index') }}" class="py-2.5 px-3 transition-colors shrink-0 {{ request()->routeIs('realcount.*') ? 'text-[#008a24] border-b-2 border-[#d60000]' : 'text-gray-900 dark:text-gray-100 hover:text-[#d60000]' }}">
+                        REAL COUNT
+                    </a>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                 </div>
             </nav>
             <hr class="border-gray-200 dark:border-zinc-800">
@@ -419,6 +441,7 @@
                         <a href="{{ route('home') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('home') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Home</a>
                         @foreach($mainNavCategories as $cat)
                             <a href="{{ route('category.show', $cat['slug']) }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->is('kanal/'.$cat['slug'].'*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">{{ $cat['nama'] }}</a>
+<<<<<<< HEAD
 
                             @if($cat['slug'] === 'politik')
                                 <a href="{{ route('realcount.index') }}" class="py-2 px-3 pl-6 rounded-lg transition-colors {{ request()->routeIs('realcount.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">&#8627; Real Count</a>
@@ -428,6 +451,13 @@
                         <a href="{{ route('index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('index') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Index</a>
                         <a href="{{ route('curhat.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('curhat.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Curhat Rakyat</a>
                         <a href="{{ route('poll.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('poll.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Polling</a>
+=======
+                        @endforeach
+                        <a href="{{ route('video.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('video.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Video</a>
+                        <a href="{{ route('curhat.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('curhat.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Curhat Rakyat</a>
+                        <a href="{{ route('poll.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('poll.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Polling</a>
+                        <a href="{{ route('realcount.index') }}" class="py-2 px-3 rounded-lg transition-colors {{ request()->routeIs('realcount.*') ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#008a24]' : 'hover:bg-gray-100 dark:hover:bg-zinc-800 text-gray-800 dark:text-gray-200' }}">Real Count</a>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                     </div>
                 </div>
             </div>
@@ -705,4 +735,8 @@
     </script>
     @stack('scripts')
 </body>
+<<<<<<< HEAD
 </html>
+=======
+</html>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5

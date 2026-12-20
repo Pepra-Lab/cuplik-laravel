@@ -35,7 +35,12 @@
                 <thead class="bg-gray-50 dark:bg-zinc-800/60 text-gray-500 font-bold border-b border-gray-200 dark:border-zinc-800 uppercase tracking-wider">
                     <tr>
                         <th class="px-4 py-3.5">Kategori</th>
+<<<<<<< HEAD
                         <th class="px-4 py-3.5">Pemasang & Isi Iklan</th>
+=======
+                        <th class="px-4 py-3.5">Judul & Isi Iklan</th>
+                        <th class="px-4 py-3.5">Kontak Pengiklan</th>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                         <th class="px-4 py-3.5 text-center">Status</th>
                         <th class="px-4 py-3.5">Tanggal</th>
                         <th class="px-4 py-3.5 text-right">Aksi Moderasi</th>
@@ -51,10 +56,20 @@
                             </td>
                             <td class="px-4 py-3">
                                 <div class="max-w-md">
+<<<<<<< HEAD
                                     <div class="font-bold text-gray-900 dark:text-white">{{ $ik->pemasang }}</div>
                                     <div class="text-[11px] text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">{{ $ik->isi }}</div>
                                 </div>
                             </td>
+=======
+                                    <div class="font-bold text-gray-900 dark:text-white">{{ $ik->judul }}</div>
+                                    <div class="text-[11px] text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">{{ $ik->konten }}</div>
+                                </div>
+                            </td>
+                            <td class="px-4 py-3 font-mono font-bold text-gray-700 dark:text-gray-300">
+                                {{ $ik->kontak }}
+                            </td>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                             <td class="px-4 py-3 text-center">
                                 @if($ik->status === 'Disetujui')
                                     <span class="badge-status-ok">Disetujui</span>

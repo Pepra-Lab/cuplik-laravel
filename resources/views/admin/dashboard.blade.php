@@ -53,6 +53,7 @@
         </div>
     </div>
 
+<<<<<<< HEAD
     <!-- Grafik Berita -->
     <div class="space-y-6">
         <!-- Grafik 1: Berita per hari -->
@@ -87,6 +88,8 @@
         </div>
     </div>
 
+=======
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
     <!-- Productivity Matrix Header & Filter -->
     <div class="bg-white dark:bg-[#121914] p-5 rounded-xl border border-gray-200 dark:border-zinc-800 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-gray-100 dark:border-zinc-800 pb-4">
@@ -148,7 +151,11 @@
                                 </tr>
                             @empty
                                 <tr>
+<<<<<<< HEAD
                                     <td colspan="5" class="px-3 py-4 text-center text-gray-400">Belum ada editor dengan berita di bulan ini.</td>
+=======
+                                    <td colspan="5" class="px-3 py-4 text-center text-gray-400">Belum ada data editor.</td>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                                 </tr>
                             @endforelse
                         </tbody>
@@ -187,7 +194,11 @@
                                 </tr>
                             @empty
                                 <tr>
+<<<<<<< HEAD
                                     <td colspan="5" class="px-3 py-4 text-center text-gray-400">Belum ada penulis dengan berita di bulan ini.</td>
+=======
+                                    <td colspan="5" class="px-3 py-4 text-center text-gray-400">Belum ada data penulis.</td>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
                                 </tr>
                             @endforelse
                         </tbody>
@@ -266,6 +277,7 @@
 
 </div>
 @endsection
+<<<<<<< HEAD
 
 @push('scripts')
 <script>
@@ -341,3 +353,5 @@
     })();
 </script>
 @endpush
+=======
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5

@@ -400,8 +400,26 @@
         </div>
 
         <!-- 3. Space Iklan (Sidebar) -->
+<<<<<<< HEAD
         @include('frontend.partials.iklan-sidebar')
         @include('frontend.partials.iklan-slide')
+=======
+        <div class="bg-gray-50 dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl p-4 text-center">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-2">
+                Space Iklan Sponsor
+            </span>
+            @if($iklanSidebar && $iklanSidebar->gambar)
+                <a href="{{ $iklanSidebar->link ?: '#' }}" class="block max-w-[300px] mx-auto">
+                    <img src="{{ asset($iklanSidebar->gambar) }}" alt="{{ $iklanSidebar->judul }}" class="w-full h-auto rounded-lg mx-auto">
+                </a>
+            @else
+                <div class="h-48 bg-zinc-100 dark:bg-zinc-800 rounded-lg flex flex-col items-center justify-center p-4 border border-dashed border-gray-300 dark:border-zinc-700">
+                    <span class="text-xs font-bold text-gray-500 uppercase">Banner 300 × 250 px</span>
+                    <span class="text-[10px] text-gray-400 mt-1">Advertorial &amp; Promosi Usaha</span>
+                </div>
+            @endif
+        </div>
+>>>>>>> 23bb32769fa2788fcf7439b9aecb1f47676947a5
 
         <!-- 4. Berita Terpopuler -->
         <div class="bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl p-5 space-y-4 shadow-sm">
